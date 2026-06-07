@@ -11,7 +11,7 @@ app.get("/api/campania", (req, res) => {
 })
 
 app.get("/api/avisos", (req, res) => {
-  res.send("Aviso comunitario: verifica la fuente, confirma la fecha y usa lenguaje respetuoso.")
+  res.send("Aviso comunitario: verifica la fuente, confirma la fecha y usa lenguaje respetuoso. ¿Ésto me está sirviendo?")
 })
 
 app.post("/api/propuestas", (req, res) => {

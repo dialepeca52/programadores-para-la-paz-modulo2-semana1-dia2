@@ -1,46 +1,46 @@
 Conceptos básicos de fetch – Módulo 2 Semana 1 Día 2
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Diego Peña
+Fecha: 06/06/2026
+Nombre de la rama: Diego_Peña
 
 Responde con tus propias palabras.
 
 1. ¿Qué es fetch?
 
-Respuesta:
+Respuesta: Es un puente entre mi servidor y srevidores externos
 
 2. ¿Para qué sirve fetch en una página web?
 
-Respuesta:
+Respuesta: Para comunicarse con otras páginas web
 
 3. ¿Qué significa que el cliente consulte información al servidor?
 
-Respuesta:
+Respuesta: Es que el cliente haga algún tipo de solicitud a un servidor
 
 4. ¿Qué ruta se usa para consultar la campaña?
 
-Respuesta:
+Respuesta: http://localhost:3000/api/campania
 
 5. ¿Qué ruta se usa para consultar avisos?
 
-Respuesta:
+Respuesta: http://localhost:3000/api/avisos
 
 6. ¿Qué ruta se usa para enviar propuestas?
 
-Respuesta:
+Respuesta: http://localhost:3000/api/propuestas
 
 7. ¿Qué método se usa para consultar información?
 
-Respuesta:
+Respuesta: se utiliza el boton de campaña o avisos
 
 8. ¿Qué método se usa para enviar información?
 
-Respuesta:
+Respuesta: se utiliza un boton para enviar las propuestas
 
 9. ¿Qué hace await en esta práctica?
 
-Respuesta:
+Respuesta: Espera a la respuesta del servidor
 
 10. ¿Cómo ayuda fetch a construir una plataforma comunitaria?
 
